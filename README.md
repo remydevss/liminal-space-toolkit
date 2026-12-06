@@ -12,6 +12,7 @@ A lightweight, open-source collection of shaders, spatial audio triggers, and pr
 1. Clone or download this repository:
    ```bash
    git clone https://github.com
+   
    ```
 2. Copy the desired scripts or shader files into your game project's assets/scripts folder.
 3. Attach the trigger or post-processing components to your player camera or level nodes.
